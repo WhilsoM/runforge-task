@@ -1,0 +1,30 @@
+.message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-5);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.error {
+  border-style: solid;
+  border-color: var(--color-failed-bg);
+}
+
+.title {
+  font-size: 18px;
+}
+
+.error .title {
+  color: var(--color-failed);
+}
+
+.description {
+  max-width: 420px;
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}

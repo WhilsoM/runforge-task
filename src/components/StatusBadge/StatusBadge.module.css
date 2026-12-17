@@ -1,0 +1,48 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px 3px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.queued {
+  color: var(--color-queued);
+  background: var(--color-queued-bg);
+}
+
+.running {
+  color: var(--color-running);
+  background: var(--color-running-bg);
+}
+
+.succeeded {
+  color: var(--color-succeeded);
+  background: var(--color-succeeded-bg);
+}
+
+.failed {
+  color: var(--color-failed);
+  background: var(--color-failed-bg);
+}
